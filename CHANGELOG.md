@@ -1,5 +1,9 @@
 ## Unreleased
 
+### Changed (2026-12-11)
+- Fedora/EPEL: `packaging/rpm/make-srpm.sh` builds a vendored `.src.rpm`, `.copr/Makefile` provides the COPR `make_srpm` entry point, and the spec builds with the distribution toolchain without an empty debuginfo package.
+- Arch Linux: `packaging/arch/prepare-aur.sh` generates AUR-ready `PKGBUILD`/`.SRCINFO` with pinned release checksums; recipes and `packaging/omarchy/package.json` match the Omarchy upstream recipe.
+
 ## [0.4.1] - 2026-11-28
 
 ### Added

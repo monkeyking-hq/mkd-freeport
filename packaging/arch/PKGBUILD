@@ -1,5 +1,6 @@
 # SPDX-FileCopyrightText: 2026 Nathan A Chadwick
 # SPDX-License-Identifier: MIT
+# Maintainer: Nathan A Chadwick <nate@monkeyking.dev>
 
 pkgname=mkd-freeport
 pkgver=0.4.0
@@ -8,6 +9,7 @@ pkgdesc='Discover and reserve TCP/UDP ports over IPv4 and IPv6 for scripts and A
 arch=('x86_64' 'aarch64')
 url='https://github.com/monkeyking-hq/mkd-freeport'
 license=('MIT')
+options=('!debug')
 depends=('gcc-libs')
 makedepends=('cargo')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
